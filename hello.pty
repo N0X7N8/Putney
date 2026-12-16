@@ -1,0 +1,40 @@
+# Пример Putney 0.12 — запуск: python putney.py примеры/hello.pty
+
+let имя = "Мир"
+say(f"привет, {имя}!")
+
+fn квадрат(x):
+    return x * x
+end
+
+repeat 3:
+    say("квадрат 5 =", квадрат(5))
+end
+
+let числа = [3, 1, 2]
+say(sorted(числа, fn(a, b): return a - b end))
+
+let x = 7
+if 0 < x < 10:
+    say(f"{x} между 0 и 10")
+end
+
+class Животное:
+    fn speak(self):
+        return "..."
+    end
+end
+
+class Пёс: Животное:
+    fn speak(self):
+        return "гав"
+    end
+end
+
+let д = Пёс()
+say("пёс говорит:", д.speak())
+
+let a, b = 1, 2
+let c, d = [10, 20]
+a, b = b, a
+say(f"обмен: a={a}, b={b}, c={c}, d={d}")
