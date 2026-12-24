@@ -1,5 +1,7 @@
 [![GitHub Stars](https://img.shields.io/github/stars/N0X7N8/Putney?style=social&label=Stars&logo=github)](https://github.com/N0X7N8/Putney)
 
+[![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 # 🦊 Putney
 
 > **Маленький язык с большими возможностями.**  
