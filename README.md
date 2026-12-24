@@ -1,4 +1,4 @@
-https://img.shields.io/github/stars/N0X7N8/Putney?style=flat-square&label=Stars&logo=github&labelColor=white&color=white
+[![GitHub Stars](https://img.shields.io/github/stars/N0X7N8/Putney?style=flat-square&label=Stars&logo=github&labelColor=white&color=white)](https://github.com/N0X7N8/Putney)
 
 # 🦊 Putney
 
