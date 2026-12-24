@@ -1,5 +1,4 @@
-https://img.shields.io/github/stars/ВЛАДЕЛЕЦ/РЕПО?style=flat-square&label=Stars&logo=github&labelColor=white&color=white
-
+https://img.shields.io/github/stars/N0X7N8/Putney?style=flat-square&label=Stars&logo=github&labelColor=white&color=white
 
 # 🦊 Putney
 
